@@ -121,7 +121,7 @@ export const anniversaryData = {
       title: "Our Funny Mustache Moment 😂🥸💗🫶🏻",
       date: "Special Day",
       category: "Romantic",
-      src: "https://res.cloudinary.com/durp4i12/image/upload/v1793343777/WhatsApp_Image_2026-10-10_at_16.42.53.jpg",
+      src: "https://res.cloudinary.com/durp4i12/image/upload/v1795165294/WhatsApp_Image_2026-10-10_at_16.42.53.jpg",
       note: "En chellammmm 😂🥹💞, indha funny moustache look-ah paaru diii! 🤣🥸❤️ Un face-la andha expression-um, namma rendu peroda comedy-um serndhu indha photo-va semma funny memory-ah maathiduchu di en azhagiyeee 🙈💗. Unna paathu sirikkiradhum, nee enna paathu sirikkiradhum, rendu perum control panna mudiyama laugh panradhuvum 😂🫂💕 — idhellame namma relationship-la romba cute moments diii! 🧸🌷\nNamma love story-la romantic memories mattum illa, ippadi mokka jokes, funny looks, silly poses nu neraiya happiness-um irukku 🤭💖. Indha photo-va eppo paarthalum andha naal nyabagam vandhu sirippu varanum diii! 🥹❤️♾️\n“A little mustache, a lot of laughter, and two hearts making the silliest memories together.” 😂🥸💗🌹🫶🏻",
     },
     {
@@ -129,7 +129,7 @@ export const anniversaryData = {
       title: "Our Cute Little Love Bites 🥹💗🙈🫶🏻",
       date: "Special Day",
       category: "Romantic",
-      src: "https://res.cloudinary.com/durp4i12/image/upload/v1793343865/WhatsApp_Image_2026-10-10_at_16.42.55.jpg",
+      src: "https://res.cloudinary.com/durp4i12/image/upload/v1795165407/WhatsApp_Image_2026-10-10_at_16.42.55.jpg",
       note: "En azhagiyeee 😚💞, namma indha cute little love bites moments ellame romba playful-ahவும் special-ahவும் irukkum diii 🙈❤️. Un kooda irukkura chinna chinna naughty moments 😂💗, teasing, sirippu, cute expressions — idhellame namma love story-ku thani azhagu di en chellam 🧸🌷. Andha moments-a ninaichaale face-la automatic-ah smile vandhurum 🥹💕. Namma rendu perum oruthara oruthar tease pannitu, kadaisila serndhu sirikkura andha happiness dhaan enakku romba precious diii 🫂💖♾️.\n“Little playful moments, endless giggles, and a love that makes even the smallest memories feel special.” 💋💗🌹🫶🏻♾️",
     },
     {
