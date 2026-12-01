@@ -68,8 +68,9 @@ export default function VideoSection() {
   // Current active video playing in the main cinema screen (defaults to permanent pondatti video)
   const [activeVideo, setActiveVideo] = useState(() => permanentVideos[0] || videos[0]);
 
-  // Form input states for pasting video
+  // Form input states for uploading video
   const [pastedUrl, setPastedUrl] = useState('');
+  const [selectedFileName, setSelectedFileName] = useState('');
   const [videoTitle, setVideoTitle] = useState('');
   const [videoNote, setVideoNote] = useState('');
   const [uploadError, setUploadError] = useState('');
@@ -98,11 +99,11 @@ export default function VideoSection() {
 
   const isYouTube = getYouTubeEmbedUrl(activeVideo?.src);
 
-  // Paste & Load Video (Waits for user to click play)
+  // Upload & Load Video (Waits for user to click play)
   const handleRunVideoNow = (e) => {
     if (e) e.preventDefault();
     if (!pastedUrl.trim()) {
-      setUploadError('Please paste a video URL or select a video file.');
+      setUploadError('Please select a video file to upload.');
       return;
     }
 
@@ -123,6 +124,7 @@ export default function VideoSection() {
 
     // Reset inputs
     setPastedUrl('');
+    setSelectedFileName('');
     setVideoTitle('');
     setVideoNote('');
     setIsSuccessToast(true);
@@ -156,6 +158,7 @@ export default function VideoSection() {
     setUploadError('');
     const localUrl = URL.createObjectURL(file);
     setPastedUrl(localUrl);
+    setSelectedFileName(file.name);
     if (!videoTitle) {
       setVideoTitle(file.name.replace(/\.[^/.]+$/, ''));
     }
@@ -200,40 +203,29 @@ export default function VideoSection() {
           Captured in Motion • Our Videos
         </h2>
         <p className="text-sky-200/80 text-sm sm:text-base font-light">
-          Watch our favorite videos together! Paste any video URL (Cloudinary, direct MP4, or YouTube) to play and run your video instantly.
+          Watch our favorite videos together! Upload any video file from your device to play and run your video instantly.
         </p>
       </div>
 
-      {/* PASTE & RUN VIDEO CONTROL PANEL */}
+      {/* UPLOAD & RUN VIDEO CONTROL PANEL */}
       <div className="max-w-3xl mx-auto mb-12 glass-panel rounded-3xl p-6 sm:p-8 border border-sky-400/30 shadow-2xl relative">
         <div className="flex items-center gap-2 mb-4 border-b border-slate-800 pb-3">
           <Film className="w-5 h-5 text-sky-400" />
           <h3 className="text-base sm:text-lg font-serif font-bold text-white">
-            Paste & Run Your Video
+            Upload & Run Your Video
           </h3>
           <span className="ml-auto text-[11px] text-sky-300/70 font-mono">
-            Direct MP4 • Cloudinary • YouTube
+            MP4 • WebM • MOV
           </span>
         </div>
 
         <form onSubmit={handleRunVideoNow} className="space-y-4">
-          {/* URL Input */}
+          {/* Video File Upload */}
           <div>
             <label className="block text-xs font-semibold uppercase tracking-wider text-sky-300 mb-1.5">
-              Paste Video URL:
+              Select Video File:
             </label>
-            <div className="flex flex-col sm:flex-row gap-2">
-              <input
-                type="text"
-                placeholder="https://res.cloudinary.com/.../video.mp4 or YouTube link"
-                value={pastedUrl}
-                onChange={(e) => {
-                  setPastedUrl(e.target.value);
-                  if (uploadError) setUploadError('');
-                }}
-                className="flex-1 bg-slate-950 border border-slate-700 focus:border-sky-400 rounded-xl px-4 py-2.5 text-xs sm:text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-sky-500/30 transition font-mono"
-              />
-
+            <div className="flex flex-wrap items-center gap-3">
               {/* Upload from device button */}
               <label className="cursor-pointer px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold flex items-center justify-center gap-1.5 border border-slate-700 transition shrink-0">
                 <Upload className="w-3.5 h-3.5 text-sky-300" />
@@ -245,6 +237,9 @@ export default function VideoSection() {
                   className="hidden"
                 />
               </label>
+              <span className="text-xs text-slate-400 truncate max-w-xs">
+                {selectedFileName ? `${selectedFileName} ✅` : 'No file chosen'}
+              </span>
             </div>
           </div>
 
@@ -367,7 +362,7 @@ export default function VideoSection() {
             ) : (
               <div className="flex flex-col items-center justify-center text-slate-500 p-8 text-center space-y-2">
                 <Video className="w-12 h-12 text-slate-600" />
-                <p className="text-sm">Paste a video link above to start watching!</p>
+                <p className="text-sm">Upload a video file above to start watching!</p>
               </div>
             )}
           </div>
@@ -378,11 +373,10 @@ export default function VideoSection() {
               <div className="space-y-1 max-w-xl">
                 <div className="flex items-center gap-2">
                   <span
-                    className={`px-2.5 py-0.5 rounded-full text-[10px] font-semibold border ${
-                      isPlaying
-                        ? 'bg-emerald-500/20 text-emerald-300 border-emerald-400/30'
-                        : 'bg-sky-500/20 text-sky-300 border-sky-400/30'
-                    }`}
+                    className={`px-2.5 py-0.5 rounded-full text-[10px] font-semibold border ${isPlaying
+                      ? 'bg-emerald-500/20 text-emerald-300 border-emerald-400/30'
+                      : 'bg-sky-500/20 text-sky-300 border-sky-400/30'
+                      }`}
                   >
                     {isPlaying ? 'Playing Now ▶' : 'Ready to Play 🎬'}
                   </span>
@@ -411,11 +405,10 @@ export default function VideoSection() {
                         }
                       }
                     }}
-                    className={`px-4 py-2 rounded-full text-xs font-semibold flex items-center gap-2 transition border ${
-                      isPlaying
-                        ? 'bg-slate-800 hover:bg-slate-700 text-slate-200 border-slate-700'
-                        : 'bg-sky-500 hover:bg-sky-400 text-white border-sky-400 shadow-md shadow-sky-500/30'
-                    }`}
+                    className={`px-4 py-2 rounded-full text-xs font-semibold flex items-center gap-2 transition border ${isPlaying
+                      ? 'bg-slate-800 hover:bg-slate-700 text-slate-200 border-slate-700'
+                      : 'bg-sky-500 hover:bg-sky-400 text-white border-sky-400 shadow-md shadow-sky-500/30'
+                      }`}
                   >
                     {isPlaying ? (
                       <>
@@ -479,8 +472,8 @@ export default function VideoSection() {
                   }
                 }}
                 className={`group cursor-pointer rounded-2xl p-4 transition-all duration-300 relative border ${isCurrent
-                    ? 'bg-slate-900 border-sky-400 shadow-xl shadow-sky-500/20 ring-1 ring-sky-400/50'
-                    : 'bg-slate-900/60 border-slate-800 hover:border-slate-700 hover:bg-slate-900'
+                  ? 'bg-slate-900 border-sky-400 shadow-xl shadow-sky-500/20 ring-1 ring-sky-400/50'
+                  : 'bg-slate-900/60 border-slate-800 hover:border-slate-700 hover:bg-slate-900'
                   }`}
               >
                 {/* Delete button for user added videos */}
@@ -514,8 +507,8 @@ export default function VideoSection() {
                   <div className="absolute inset-0 flex items-center justify-center bg-black/40 group-hover:bg-black/20 transition">
                     <div
                       className={`w-10 h-10 rounded-full flex items-center justify-center transition ${isCurrent
-                          ? 'bg-sky-500 text-white scale-110 shadow-lg shadow-sky-500/40'
-                          : 'bg-slate-950/80 text-sky-200 group-hover:scale-110'
+                        ? 'bg-sky-500 text-white scale-110 shadow-lg shadow-sky-500/40'
+                        : 'bg-slate-950/80 text-sky-200 group-hover:scale-110'
                         }`}
                     >
                       <Play className="w-4 h-4 fill-current ml-0.5" />
@@ -523,9 +516,8 @@ export default function VideoSection() {
                   </div>
 
                   {isCurrent && (
-                    <span className={`absolute top-2 left-2 px-2 py-0.5 rounded-full text-[10px] font-semibold text-white shadow ${
-                      isPlaying ? 'bg-emerald-500' : 'bg-sky-500'
-                    }`}>
+                    <span className={`absolute top-2 left-2 px-2 py-0.5 rounded-full text-[10px] font-semibold text-white shadow ${isPlaying ? 'bg-emerald-500' : 'bg-sky-500'
+                      }`}>
                       {isPlaying ? 'Playing ▶' : 'Selected 🎬'}
                     </span>
                   )}
