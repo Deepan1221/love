@@ -409,6 +409,15 @@ export const anniversaryData = {
       category: "Romantic",
       isPermanent: true,
     },
+    {
+      id: "permanent-pondatti-2",
+      title: "Ours Forever love 🫀",
+      date: "Forever Memory",
+      src: "https://res.cloudinary.com/durp4i12/video/upload/v1796395789/1796394945561206.mov",
+      note: "I love you di CAKE uhhh 💋💋",
+      category: "Romantic",
+      isPermanent: true,
+    },
   ],
 
   // Personal Love Quotes Collection

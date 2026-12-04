@@ -30,6 +30,14 @@ export default function VideoSection() {
         note: "En azhagana pondatti... Every smile, every laugh, and every glance caught in motion. A memory we will replay forever! 💖💍♾️",
         isPermanent: true,
       },
+      {
+        id: "permanent-pondatti-2",
+        title: "Ours Forever love 🫀",
+        date: "Forever Memory",
+        src: "https://res.cloudinary.com/durp4i12/video/upload/v1796395789/1796394945561206.mov",
+        note: "I love you di CAKE uhhh 💋💋",
+        isPermanent: true,
+      },
     ];
   }, []);
 
