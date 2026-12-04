@@ -209,7 +209,7 @@ export const anniversaryData = {
       title: "Aiyoooo en azhagiiiiii 😭💗",
       date: "Special Day",
       category: "Goofy",
-      src: "https://res.cloudinary.com/durp4i12/image/upload/v1793344710/WhatsApp_Image_2026-10-10_at_16.42.55.jpg",
+      src: "https://res.cloudinary.com/durp4i12/image/upload/v1793341908/file_00000000516c8211a6e020ca8a2f85a7.png",
       note: "unna azhagi nu koopidumbodhe en manasukulla oru thani happiness varudhu di en chellakuttyyy 🥹💕. Un cute smile 😊🎀, un azhagana eyes 👀🤍, un shy expressions 🙈💖, nee sirikkumbodhu varra andha happiness 😂🦋 — idhellame enakku romba precious diii 😭🫂💞.\nEn azhagiye, nee oru flower maadhiri 🌹🌷, un presence oru peaceful breeze maadhiri 🍃🤍, un sirippu enakku favourite song maadhiri 🎶💗. Un kooda pesura chinna chinna conversations, mokka jokes-ku serndhu sirikkuradhu 🤭🤣, cute-ah sanda poduradhu 😚💞, appuram marubadiyum pesi sirikkuradhu — idhellame namma story-la enakku romba favourite memories diii 🥹📸💖.\nEn azhagi, nee photo-la mattum azhagu illa di; un kindness-la, un caring heart-la, un cute character-la kooda azhagu irukku. 🤍🫶🏻🌸 Nee un mela confidence vechuttu, un dreams-ah follow panni, eppovume un beautiful smile-oda happy-ah irukkanum di en chellam 👑💗🦋.\n“My Azhagii, my little flower, my sweetest happiness, and my forever favourite person. No matter how many beautiful things I see in this world, you’ll always be someone special to my heart.” 🥹🌹💗🫂💋💍♾️",
     },
     {
@@ -225,7 +225,7 @@ export const anniversaryData = {
       title: "My Little Angel, Sent to Make My World More Beautiful 👼🏻🤍🥹🪽♾️",
       date: "Special Day",
       category: "Romantic",
-      src: "https://res.cloudinary.com/durp4i12/image/upload/v1793344935/WhatsApp_Image_2026-10-10_at_16.42.53.jpg",
+      src: "https://res.cloudinary.com/durp4i12/image/upload/v1796406934/20.jpg",
       note: "En chellakutty diii 🥹🤍🪽, nee en life-la vandha apram chinna chinna moments kooda romba beautiful-ah maariduchu di en azhagiye 🌷💗. Un cute smile 😊🎀, un sweet eyes 👀🤍, un kindness, un caring heart ellame unna enakku oru angel maadhiri feel panna vaikkudhu diii 😭🫶🏻💖.\nAngel-na wings vechirukkanum nu illa di 🤍🪽; sila peroda presence-e namma life-ku happiness-um peace-um kondu varum. Enakku appadi oru special person nee dhaan di en chellam 🥹🫂💕. Nee sirikkumbodhu enakkum sirippu varum 😂💗, nee happy-ah irukkumbodhu en manasum happy-ah irukkum 🌸🦋, un kooda pesura ovvoru moment-um enakku oru sweet memory-ah maaridum diii 📸💞.\nUn dreams ellam niraiveranum ✨🌈, un face-la irukkura smile eppovume irukkanum 😊🤍, nee un life-la confident-ah, peaceful-ah, happy-ah irukkanum di en beautiful girl 👑🌹. Naanum unakku care-um support-um kudukkura oru nalla person-ah irukkanum nu aasai diii 🫶🏻💖.\n“You don't need wings to be my angel. Your beautiful heart, your lovely smile, and the happiness you bring into my life make you my little angel forever.” 👼🏻🤍🪽🥹💗🌷♾️",
     },
     {
